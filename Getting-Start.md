@@ -3,7 +3,7 @@
 
 Vagrantを使った環境構築手順です。
 
-1. Gemfileに下記を追記する
+1. `Gemfile` に下記を追記する
  ``` ruby
 group :development do
       gem 'itamae-plugin-recipe-rvm', github: 'tk-hamaguchi/itamae-plugin-recipe-rvm', require: false
@@ -11,7 +11,7 @@ group :development do
 end
 ```
 
-2. bundle installでインストールする
+2. `bundle install` でインストールする
  ``` shell
 $ bundle install
 ```
@@ -21,7 +21,7 @@ $ bundle install
 $ bundle exec rails g ishizue:install
 ```
 
-4. サーバーに設定する公開鍵をmisc/ssh_keysフォルダにコピーする
+4. サーバーに設定する公開鍵を `misc/ssh_keysフォルダ` にコピーする
  ``` sh
 $ cp ~/.ssh/id_rsa.pub misc/ssh_keys
 ```
@@ -31,13 +31,13 @@ $ cp ~/.ssh/id_rsa.pub misc/ssh_keys
 デプロイ
 --------
 
-次にVagrantで仮想マシンを作成し、そこにデプロイしてみます。
+次に `Vagrant` で仮想マシンを作成し、そこにデプロイしてみます。
 デプロイテンプレートには `Vagrantfile` も含まれているため、それを使ってCentOS7のboxにインストールします。
 
 1. 作業ディレクトリを `misc/itamae` に移し、仮想マシンを作成します
  ``` sh
 $ cd misc/itamae/
-$ vagrant up
+$ vagrant up centos7
 ```
  仮想マシンは `Vagrantfile` の中に定義されている通り `192.168.33.10` のIPで上がってきます。
  ```
