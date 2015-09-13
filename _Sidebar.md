@@ -1,6 +1,8 @@
 * [[Home]]
 * [[Getting Start]]
 * [[Install]]
+* [[Deploy config]]
+* [[Setup your server]]
 * Cookbooks
  * [[Nginx|Cookbooks-Nginx]]
  * [[MariaDB|Cookbooks-MariaDB]]
