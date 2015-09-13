@@ -5,6 +5,7 @@
 * [[Deploy config]]
 * [[Update rails app with Capistrano]]
 * Cookbooks
+ * [[Yum|Cookbooks-Yum]]
  * [[Nginx|Cookbooks-Nginx]]
  * [[MariaDB|Cookbooks-MariaDB]]
  * [[Redis|Cookbooks-Redis]]
