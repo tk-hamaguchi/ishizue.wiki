@@ -3,6 +3,7 @@
 * [[Install]]
 * [[Setup your server]]
 * [[Deploy config]]
+* [[Update rails app with Capistrano]]
 * Cookbooks
  * [[Nginx|Cookbooks-Nginx]]
  * [[MariaDB|Cookbooks-MariaDB]]
