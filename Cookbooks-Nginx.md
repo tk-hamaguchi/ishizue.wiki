@@ -2,6 +2,8 @@
 |:---------------------------------------------|
 | [misc/itamae/cookbooks/nginx/default.rb](https://github.com/tk-hamaguchi/ishizue_sample/blob/master/misc/itamae/cookbooks/nginx/default.rb)        |
 
+フロントエンドとしてのNginxをインストールし、設定を行うCookbookです。
+
 CentOS7の場合、[Nginxの公式Yumリポジトリ](http://nginx.org/en/linux_packages.html)からインストールを行います。
 
 /etc/nginx/nginx.conf
