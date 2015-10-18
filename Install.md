@@ -3,7 +3,6 @@ Vagrantを使った環境構築手順です。
 1. `Gemfile` に下記を追記する
  ``` ruby
 group :development do
-      gem 'itamae-plugin-recipe-rvm', github: 'tk-hamaguchi/itamae-plugin-recipe-rvm', require: false
       gem 'ishizue', github: 'tk-hamaguchi/ishizue'
 end
 ```
