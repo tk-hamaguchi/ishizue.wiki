@@ -6,4 +6,11 @@
 開始後は8181ポートで待ち受けを開始します。
 
 監視対象のリソースは下記の通りです。
-* 
+
+* System 'localhost'
+* Process 'sshd'
+* Process 'YOUR_RAILS_APP'
+* Process 'YOUR_RAILS_APP_sidekiq'
+* Process 'nginx'
+* Process 'munin-node'
+
