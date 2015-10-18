@@ -1,6 +1,8 @@
 epel
 --------
 
-CentOSの場合、`epel-release`からEPELのリポジトリを追加します。
+| `rails g ishizue:install`で生成されるcookbook |
+|:---------------------------------------------|
+| [misc/itamae/cookbooks/epel/default.rb](https://github.com/tk-hamaguchi/ishizue_sample/blob/master/misc/itamae/cookbooks/epel/default.rb)        |
 
-* cookbook -> [lib/generators/ishizue/install/templates/itamae/cookbooks/redis/default.rb](https://github.com/tk-hamaguchi/ishizue/blob/master/lib/generators/ishizue/install/templates/itamae/cookbooks/redis/default.rb)
+CentOSの場合、`epel-release`からEPELのリポジトリを追加します。
